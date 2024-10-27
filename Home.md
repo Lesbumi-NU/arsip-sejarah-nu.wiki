@@ -18,17 +18,17 @@ timeline
         1942-1949 : Pendudukan Jepang
         : Resolusi Jihad (1945)
         : Kontribusi Ulama
-        : Pengaruh Sosial & Militer
+        : Laskar Hizbullah & Sabilillah
     section Demokrasi Liberal
         1950-1959 : NU jadi Parpol (1952)
         : Peran di Konstituante
         : Hubungan Organisasi
         : Pengembangan Pendidikan
-    section Era Soekarno
+    section Demokrasi Terpimpin
         1959-1965 : Dekrit Presiden
         : Posisi di Pemerintahan
         : Sikap terhadap PKI
-        : Situasi Sosial-Politik
+        : Program Ekonomi & Sosial
     section Orde Baru
         1966-1998 : Tragedi 1965
         : Khittah 1926 (1984)
@@ -40,10 +40,10 @@ timeline
         : Penguatan Peran Sosial
         : Transformasi Digital
     section Kontemporer
-        2020-Sekarang : Pandemi COVID-19
-        : Dakwah Digital
-        : Partisipasi Global
-        : Inovasi Baru
+        2020-Sekarang : Respons Krisis Global
+        : Modernisasi Kelembagaan
+        : Pengembangan Ekonomi & Pendidikan
+        : Diplomasi Internasional
 ```
 
 ## 1. **Periode Sebelum Pendirian (Awal Abad 20 - 1926)**
