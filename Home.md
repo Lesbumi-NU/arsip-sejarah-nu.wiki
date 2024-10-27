@@ -121,6 +121,24 @@ Di tengah tekanan pemikiran reformis, ulama tradisionalis mulai membangun jaring
 
 ## 2. **Periode Pendirian dan Konsolidasi NU (1926 - 1942)**
 
+### 2.0. Muktamar Era Awal
+
++ Muktamar 1 (Surabaya, 1926) 
++ Muktamar 2 (Surabaya, 1927)
++ Muktamar 3 (Surabaya, 1928)
++ Muktamar 4 (Semarang, 1929)
++ Muktamar 5 (Pekalongan, 1930)
++ Muktamar 6 (Cirebon, 1931)
++ Muktamar 7 (Bandung, 1932)
++ Muktamar 8 (Jakarta, 1933)
++ Muktamar 9 (Banyuwangi, 1934)
++ Muktamar 10 (Surakarta, 1935)
++ Muktamar 11 (Banjarmasin, 1936)
++ Muktamar 12 (Malang, 1937)
++ Muktamar 13 (Banten, 1938)
++ Muktamar 14 (Magelang, 1939)
++ Muktamar 15 (Surabaya, 1940)
+
 ### 2.1. **Pendirian NU (1926)**
 
 Nahdlatul Ulama (NU) didirikan pada 31 Januari 1926 oleh KH. Hasyim Asy'ari dan ulama tradisionalis lainnya. Pembentukan NU dilatarbelakangi oleh kekhawatiran terhadap gerakan pembaharuan Islam (reformisme) yang dianggap dapat mengikis tradisi keagamaan lokal yang bermazhab. NU berperan sebagai pelindung ajaran Ahlus Sunnah wal Jama'ah di Nusantara, menekankan pentingnya menghormati tradisi dan keberagaman dalam praktik beragama.
@@ -142,6 +160,12 @@ NU mendirikan madrasah sebagai sistem pendidikan formal yang lebih terstruktur u
 NU aktif berpartisipasi di Volksraad (Dewan Rakyat), sebuah lembaga perwakilan yang dibentuk oleh pemerintah kolonial. Tokoh-tokoh NU seperti KH. Wahab Hasbullah memperjuangkan hak-hak umat Islam di Volksraad, termasuk perlindungan hukum terhadap ajaran dan praktik Islam tradisional, serta akses yang lebih baik bagi umat Islam dalam bidang sosial dan ekonomi.
 
 ## 3. **Periode Perjuangan Kemerdekaan (1942 - 1949)**
+
+### 3.0. Muktamar Era Kemerdekaan
+
++ Muktamar 16 (Purwokerto, 1946)
++ Muktamar 17 (Madiun, 1947)
++ Muktamar 18 (Jakarta, 1948)
 
 ### 3.1. **Pendudukan Jepang**
 
@@ -201,7 +225,13 @@ NU mendirikan dan mendukung laskar-laskar perjuangan seperti *Laskar Hizbullah* 
 - Model ketahanan berbasis pesantren
 - Dokumentasi perjuangan dalam arsip pesantren
 
-## 4. **Periode Demokrasi Liberal NU (1950 - 1959)**
+## 4. **Periode Demokrasi Liberal (1950 - 1959)**
+
+### 4.0. Muktamar Era Demokrasi Liberal
+
++ Muktamar 19 (Palembang, 1951)
++ Muktamar 20 (Surabaya, 1954)
++ Muktamar 21 (Medan, 1956)
 
 ### 4.1. **NU Menjadi Partai Politik (1952)**
 
@@ -220,6 +250,11 @@ NU menjaga hubungan dengan organisasi Islam lainnya, seperti Masyumi, meskipun m
 NU memperluas jaringan pendidikan dengan mendirikan lebih banyak pesantren, madrasah, dan program sosial di berbagai daerah. NU berupaya meningkatkan kualitas pendidikan Islam sekaligus mengembangkan program-program sosial untuk mendukung kesejahteraan umat, seperti layanan kesehatan dan pemberdayaan ekonomi di kalangan umat Islam.
 
 ## 5. **Periode Demokrasi Terpimpin (1959 - 1965)**
+
+### 5.0. Muktamar Era Demokrasi Terpimpin
+
++ Muktamar 22 (Jakarta, 1959)
++ Muktamar 23 (Surakarta, 1962)
 
 ### 5.1. **Dekrit Presiden 1959**
 
@@ -280,6 +315,15 @@ Ketegangan antara NU dan PKI meningkat, terutama di daerah-daerah. PKI yang sema
 - Peningkatan layanan kesehatan
 
 ## 6. **Periode Orde Baru (1966 - 1998)**
+
+### 6.0. Muktamar Era Orde Baru
+
++ Muktamar 24 (Bandung, 1967)
++ Muktamar 25 (Surabaya, 1971)
++ Muktamar 26 (Semarang, 1979)
++ Muktamar 27 (Situbondo, 1984)
++ Muktamar 28 (Yogyakarta, 1989)
++ Muktamar 29 (Tasikmalaya, 1994)
 
 ### 6.1. **Tragedi 1965 dan Sikap NU**
 
@@ -345,7 +389,14 @@ Di bawah kepemimpinan Gus Dur, NU memasuki era baru yang lebih progresif. Gus Du
 
 Di tengah kontrol ketat pemerintahan Soeharto, NU memilih fokus pada pendidikan, pengembangan sosial, dan kegiatan keagamaan. NU mendirikan berbagai program sosial dan pendidikan, termasuk pengembangan pesantren dan madrasah. NU juga menjaga jarak dengan politik praktis dan menghindari konfrontasi dengan pemerintah, sambil tetap memperjuangkan kepentingan umat Islam secara konstruktif.
 
-## 7. **Periode Reformasi dan Kebangkitan Kembali (1998 - Sekarang)**
+## 7. **Periode Reformasi dan Kebangkitan Kembali (1998 - 2019)**
+
+### Muktamar Era Reformasi
+
++ Muktamar 30 (Kediri, 1999)
++ Muktamar 31 (Surakarta, 2004)
++ Muktamar 32 (Makassar, 2010)
++ Muktamar 33 (Jombang, 2015)
 
 ### 7.1. **Peran NU dalam Reformasi (1998)**
 
@@ -364,6 +415,10 @@ NU memperluas kiprah sosialnya dengan mendirikan berbagai lembaga pendidikan, ke
 NU memanfaatkan media sosial dan teknologi digital untuk menyebarkan dakwah dan nilai-nilai Islam moderat. Melalui platform digital, NU menjangkau generasi muda dan memperkuat komitmen terhadap Islam rahmatan lil alamin (Islam yang membawa rahmat bagi semesta) di tengah era globalisasi dan perkembangan teknologi.
 
 ## 8. **Periode Kontemporer (2020 - Sekarang)**
+
+### Muktamar Era PascaPandemi
+
++ Muktamar 34 (Lampung, 2021)
 
 ### 8.1. **Respons Terhadap Krisis Global**
 
