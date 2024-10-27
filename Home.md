@@ -4,46 +4,101 @@
 timeline
     title Periodisasi Sejarah Nahdlatul Ulama
     section Pra-NU
-        Awal Abad 20-1926 : Konteks Kolonial
+        Awal Abad 20-1926
+        : Konteks Kolonial
         : Ulama Terkemuka
         : Hubungan Timur Tengah
         : Jaringan Ulama Tradisionalis
     section Masa Awal
-        1926-1942 : Pendirian NU
+        1926-1942
+        : Pendirian NU
         : Prinsip Aswaja
         : Struktur Organisasi
         : Madrasah & Pesantren
         : Kiprah di Volksraad
+        :
+        : Muktamar 1 (Surabaya, 1926)
+        : Muktamar 2 (Surabaya, 1927)
+        : Muktamar 3 (Surabaya, 1928)
+        : Muktamar 4 (Semarang, 1929)
+        : Muktamar 5 (Pekalongan, 1930)
+        : Muktamar 6 (Cirebon, 1931)
+        : Muktamar 7 (Bandung, 1932)
+        : Muktamar 8 (Jakarta, 1933)
+        : Muktamar 9 (Banyuwangi, 1934)
+        : Muktamar 10 (Surakarta, 1935)
+        : Muktamar 11 (Banjarmasin, 1936)
+        : Muktamar 12 (Malang, 1937)
+        : Muktamar 13 (Banten, 1938)
+        : Muktamar 14 (Magelang, 1939)
+        : Muktamar 15 (Surabaya, 1940)
+
     section Kemerdekaan
-        1942-1949 : Pendudukan Jepang
+        1942-1949
+        : Pendudukan Jepang
         : Resolusi Jihad (1945)
         : Kontribusi Ulama
         : Laskar Hizbullah & Sabilillah
+        :
+        : Muktamar 16 (Purwokerto, 1946)
+        : Muktamar 17 (Madiun, 1947)
+        : Muktamar 18 (Jakarta, 1948)
+
     section Demokrasi Liberal
-        1950-1959 : NU jadi Parpol (1952)
+        1950-1959
+        : NU jadi Parpol (1952)
         : Peran di Konstituante
         : Hubungan Organisasi
         : Pengembangan Pendidikan
+        :
+        : Muktamar 19 (Palembang, 1951)
+        : Muktamar 20 (Surabaya, 1954)
+        : Muktamar 21 (Medan, 1956)
+
     section Demokrasi Terpimpin
-        1959-1965 : Dekrit Presiden
+        1959-1965
+        : Dekrit Presiden
         : Posisi di Pemerintahan
         : Sikap terhadap PKI
         : Program Ekonomi & Sosial
+        :
+        : Muktamar 22 (Jakarta, 1959)
+        : Muktamar 23 (Surakarta, 1962)
+
     section Orde Baru
-        1966-1998 : Tragedi 1965
+        1966-1998
+        : Tragedi 1965
         : Khittah 1926 (1984)
         : Kepemimpinan Gus Dur
         : Adaptasi Era Soeharto
+        :
+        : Muktamar 24 (Bandung, 1967)
+        : Muktamar 25 (Surabaya, 1971)
+        : Muktamar 26 (Semarang, 1979)
+        : Muktamar 27 (Situbondo, 1984)
+        : Muktamar 28 (Yogyakarta, 1989)
+        : Muktamar 29 (Tasikmalaya, 1994)
+
     section Reformasi
-        1998-2020 : Peran dalam Reformasi
+        1998-2020
+        : Peran dalam Reformasi
         : Gus Dur Presiden
         : Penguatan Peran Sosial
         : Transformasi Digital
+        :
+        : Muktamar 30 (Kediri, 1999)
+        : Muktamar 31 (Surakarta, 2004)
+        : Muktamar 32 (Makassar, 2010)
+        : Muktamar 33 (Jombang, 2015)
+
     section Kontemporer
-        2020-Sekarang : Respons Krisis Global
+        2020-Sekarang
+        : Respons Krisis Global
         : Modernisasi Kelembagaan
         : Pengembangan Ekonomi & Pendidikan
         : Diplomasi Internasional
+        :
+        : Muktamar 34 (Lampung, 2021)
 ```
 
 ## 1. **Periode Sebelum Pendirian (Awal Abad 20 - 1926)**
@@ -85,8 +140,6 @@ NU mendirikan madrasah sebagai sistem pendidikan formal yang lebih terstruktur u
 ### 2.5. **Kiprah di Volksraad**
 
 NU aktif berpartisipasi di Volksraad (Dewan Rakyat), sebuah lembaga perwakilan yang dibentuk oleh pemerintah kolonial. Tokoh-tokoh NU seperti KH. Wahab Hasbullah memperjuangkan hak-hak umat Islam di Volksraad, termasuk perlindungan hukum terhadap ajaran dan praktik Islam tradisional, serta akses yang lebih baik bagi umat Islam dalam bidang sosial dan ekonomi.
-
-Berikut adalah uraian lebih rinci untuk **Periode Perjuangan Kemerdekaan Nahdlatul Ulama (1942 - 1949)**:
 
 ## 3. **Periode Perjuangan Kemerdekaan (1942 - 1949)**
 
